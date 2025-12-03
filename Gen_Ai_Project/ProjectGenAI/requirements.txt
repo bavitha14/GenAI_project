@@ -1,0 +1,8 @@
+streamlit
+pandas
+requests
+scikit-learn
+bs4
+folium
+streamlit-folium
+fpdf2
